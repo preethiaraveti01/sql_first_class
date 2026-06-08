@@ -1,0 +1,53 @@
+-- to create a database
+create database dm;
+-- to delete a database
+drop database dm;
+-- to check databases
+show databases;
+-- to use database
+use dm;
+create database preethi;
+create table s5(
+stu_id int, stu_name varchar(30), stu_subject varchar(10));
+
+insert into s5 values(1, 'bantu', 'english'),
+(2,'simba','science');
+
+select * from s5;
+
+create table employ(
+emp_id int,
+emp_name varchar(30),
+emp_salary decimal(10,2),
+emp_dept varchar(20),
+emp_doj datetime);
+
+select * from employ;
+-- How to drop or delete table
+drop table employ;
+-- what is db
+-- Relational model
+-- rbdms 
+-- datatype
+-- int,decimal
+-- varchar(30)
+-- datetime
+-- How to create and delete db
+-- ,,,,,,,,,,,,,,,,,,,,,,, table
+-- use the db
+-- create the table hospital
+-- pat_id
+-- pat_name
+-- pat_disease
+-- pat_doj
+-- pat_doctor
+create table hospital(
+pat_id int,
+pat_name varchar(30),
+pat_disease varchar(20),
+pat_doj datetime,
+pat_doc varchar(30));
+select * from hospital;
+
+
+
